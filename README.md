@@ -1,2 +1,0 @@
-# myfinance
-my-finance

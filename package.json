@@ -1,16 +1,35 @@
 {
-  "name": "myfinance",
+  "name": "mali-man-windows",
   "version": "1.0.0",
   "private": true,
-  "description": "مدیریت مالی شخصی و اقساط - نسخه اندروید",
-  "dependencies": {
-    "@capacitor/core": "^6.1.0",
-    "@capacitor/android": "^6.1.0"
+  "description": "مالی من - نسخه ویندوز",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable nsis"
   },
   "devDependencies": {
-    "@capacitor/cli": "^6.1.0"
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
   },
-  "scripts": {
-    "sync": "npx cap sync android"
+  "build": {
+    "appId": "com.myfinance.app",
+    "productName": "مالی من",
+    "win": {
+      "target": ["portable", "nsis"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    },
+    "files": [
+      "main.js",
+      "../index.html",
+      "../manifest.webmanifest",
+      "../sw.js",
+      "../icon-*.png",
+      "../*.png"
+    ]
   }
 }

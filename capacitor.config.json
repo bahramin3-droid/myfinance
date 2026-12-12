@@ -1,0 +1,11 @@
+{
+  "appId": "com.myfinance.app",
+  "appName": "مالی من",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

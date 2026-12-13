@@ -24,6 +24,15 @@ jobs:
         with:
           node-version: 20
 
+      - name: Copy app files into electron
+        shell: bash
+        run: |
+          cp ../index.html ./index.html
+          cp ../manifest.webmanifest ./manifest.webmanifest 2>/dev/null || true
+          cp ../sw.js ./sw.js 2>/dev/null || true
+          cp ../*.png ./ 2>/dev/null || true
+          ls -lh
+
       - name: Install dependencies
         run: npm install
 

@@ -15,6 +15,16 @@
   "build": {
     "appId": "com.myfinance.app",
     "productName": "مالی من",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "manifest.webmanifest",
+      "sw.js",
+      "*.png"
+    ],
     "win": {
       "target": ["portable", "nsis"]
     },
@@ -22,14 +32,6 @@
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true
-    },
-    "files": [
-      "main.js",
-      "../index.html",
-      "../manifest.webmanifest",
-      "../sw.js",
-      "../icon-*.png",
-      "../*.png"
-    ]
+    }
   }
 }
